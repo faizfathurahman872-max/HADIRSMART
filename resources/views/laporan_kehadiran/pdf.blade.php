@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><title>Laporan Kehadiran ABSEN DIGITAL</title>
+<style>body{font-family:DejaVu Sans,sans-serif;color:#4a2b3f;font-size:10px}h2{color:#831843;text-align:center;margin-bottom:4px}p{text-align:center;color:#8a6679;font-size:9px;margin-top:0}.line{border-top:3px solid #ec4899;margin:15px 0 20px}table{width:100%;border-collapse:collapse}th{background:#831843;color:white;padding:9px;text-align:left}td{border:1px solid #f5bfd9;padding:8px}tr:nth-child(even){background:#fdf2f8}.footer{margin-top:25px;text-align:right;font-size:9px;color:#8a6679}</style></head><body>
+<h2>ABSEN DIGITAL</h2><p>Sistem Informasi Presensi dan Kehadiran Siswa</p><div class="line"></div>
+<h3 style="text-align:center">LAPORAN KEHADIRAN SISWA</h3>
+<table><thead><tr><th>No</th><th>Tanggal</th><th>NIS</th><th>Nama Siswa</th><th>Kelas</th><th>Status</th><th>Keterangan</th></tr></thead><tbody>
+@foreach($records as $item)<tr><td>{{ $loop->iteration }}</td><td>{{ \Carbon\Carbon::parse($item->tanggal)->format('d-m-Y') }}</td><td>{{ $item->siswa->nis ?? '-' }}</td><td>{{ $item->siswa->nama_lengkap ?? '-' }}</td><td>{{ $item->kelas->nama_kelas ?? '-' }}</td><td>{{ ['H'=>'Hadir','I'=>'Izin','S'=>'Sakit','A'=>'Alpa'][$item->status] ?? $item->status }}</td><td>{{ $item->keterangan ?? '-' }}</td></tr>@endforeach
+</tbody></table><div class="footer">Dicetak melalui ABSEN DIGITAL</div></body></html>

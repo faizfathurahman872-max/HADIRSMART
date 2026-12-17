@@ -1,4 +1,4 @@
-# SIHADIR — Sistem Informasi Kehadiran Siswa
+# HADIRSMART — Sistem Informasi Kehadiran Siswa
 
 Proyek ini sudah disesuaikan agar dapat dipasang pada **PHP 8.1.x** menggunakan **Laravel 10**. Fitur: login guru, dashboard, data siswa, data kelas, pencatatan kehadiran, rekapitulasi, dan ekspor PDF.
 
@@ -34,8 +34,3 @@ Jika file `.env` sudah ada, jangan jalankan perintah `copy` lagi. Jalankan `php 
 - Password: `password123`
 
 Akun tersebut dibuat oleh `php artisan migrate --seed`. Ganti password setelah pertama kali masuk untuk penggunaan nyata.
-
-## Catatan
-- Jangan menjalankan `composer install` dari folder `www`; jalankan dari folder proyek yang berisi `composer.json`.
-- ZIP tidak menyertakan `vendor`, karena folder tersebut dibuat oleh `composer install` pada komputer masing-masing.
-- Jika Composer menyatakan ekstensi PHP tidak aktif, aktifkan ekstensi yang disebutkan pada `php.ini` Laragon lalu restart terminal/Laragon.

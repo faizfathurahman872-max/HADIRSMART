@@ -5,4 +5,4 @@ return ['default'=>env('MAIL_MAILER','log'),'mailers'=>[
 'sendmail'=>['transport'=>'sendmail','path'=>env('MAIL_SENDMAIL_PATH','/usr/sbin/sendmail -bs -i')],
 'log'=>['transport'=>'log','channel'=>env('MAIL_LOG_CHANNEL')],
 'array'=>['transport'=>'array'],'failover'=>['transport'=>'failover','mailers'=>['smtp','log']],
-],'from'=>['address'=>env('MAIL_FROM_ADDRESS','hello@example.com'),'name'=>env('MAIL_FROM_NAME','SIHADIR')],'markdown'=>['theme'=>'default','paths'=>[resource_path('views/vendor/mail')]]];
+],'from'=>['address'=>env('MAIL_FROM_ADDRESS','hello@example.com'),'name'=>env('MAIL_FROM_NAME','HADIRSMART')],'markdown'=>['theme'=>'default','paths'=>[resource_path('views/vendor/mail')]]];

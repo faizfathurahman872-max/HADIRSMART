@@ -1,7 +1,7 @@
 {
     "name": "sekolah/sistem-informasi-kehadiran-siswa",
     "type": "project",
-    "description": "SIHADIR - Sistem Informasi Kehadiran Siswa",
+    "description": "HADIRSMART - Sistem Informasi Kehadiran Siswa",
     "keywords": [
         "laravel",
         "kehadiran",
